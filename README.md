@@ -21,6 +21,15 @@ Doble clic en el `.exe`, no hay que instalar nada. Si aparece **"Windows protegi
 1. Abre el `.zip` y arrastra **Ella Style** a la carpeta **Aplicaciones**.
 2. Ábrelo una vez; el Mac avisa que no puede comprobar el desarrollador. Cierra el aviso.
 3. Ve a **Ajustes del Sistema → Privacidad y seguridad**, baja hasta el mensaje de "Ella Style" y pulsa **Abrir igualmente**. Desde ahí abre normal.
+   En macOS antiguos es **Preferencias del Sistema → Seguridad y privacidad → General → Abrir de todos modos**.
+
+### Mac antiguos (por ejemplo de 2012)
+Usa **Ella-Style-Mac-Intel.zip**. En Mac con macOS anterior a 12 (Monterey) el programa se abre **en el navegador** (Safari, Chrome o Firefox) en vez de su propia ventana. Funciona igual y sin internet.
+- Para cerrarlo usa **Cerrar programa** (abajo a la izquierda); así se guarda el respaldo.
+- Si la página queda en blanco, instala **Firefox** y abre `http://127.0.0.1:8551` con el programa abierto.
+
+## ¿Cómo se usa?
+Dentro del programa está la sección **Guía de uso** con lo básico: tipos de material, qué es un sobre, cómo vender, pedidos e impuestos.
 
 ## Tus datos
 Quedan solo en tu computador, nunca se suben a internet. Actualizar a una versión nueva no borra nada: descarga el archivo nuevo y reemplaza el anterior.
